@@ -1,0 +1,76 @@
+body {
+    background-color: #fce4ec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    position: relative;
+    max-width: 400px;
+    width: 90%;
+}
+
+.main-image, .celebration-gif {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #333;
+    font-size: 1.8rem;
+}
+
+.btn-group {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+button {
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+#yesBtn {
+    background-color: #ff4081;
+    color: white;
+}
+
+#yesBtn:hover {
+    transform: scale(1.1);
+}
+
+#noBtn {
+    background-color: #e0e0e0;
+    color: #616161;
+    /* Ensure position: absolute is NOT here */
+    transition: 0.1s; 
+    z-index: 999; 
+}
+
+/* Ensure the container for buttons is working correctly */
+.btn-group {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* This creates the space between the buttons */
+    position: relative;
+}
+
+.hidden {
+    display: none;
+}
